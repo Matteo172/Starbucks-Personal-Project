@@ -8,29 +8,34 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 
         <link rel="stylesheet" href="style.css"/>
-        <link rel="icon" href="https://cdn-icons-png.flaticon.com/128/5977/5977591.png"/>
+        <link rel="icon" href="5977591.png"/>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
 
         <title>Home | Starbucks Coffee Company</title>
 
-    <head>
+    </head>
 
     <body>
           
         <nav>
 
-            <div class="logo-name">
+            <div class="logo-container">
 
-                <image class="logo-only"src="https://cdn-icons-png.flaticon.com/128/5977/5977591.png"/>
+                <img class="logo-only"src="5977591.png"/>
                 <h2>Starbucks</h2>
                 
                 <button id="menu-button" type="submit" onclick="window.location.href='menu.html'"><b>Menu</b></button>
                 <button id="merchandise-button" type="submit" onclick="window.location.href='merchandise.html'"><b>Merchandise</b></button>
                 <button id="rewards-button" type="submit" onclick="window.location.href='rewards.html'"><b>Rewards</b></button>
+            
+                <div class="user-part">
+                    <button id="find-button" type="submit" onclick="window.location.href='findstore.html'" ><img class="nav-pointer"src="535188.png"/><b> Find a Store</b></button>
+                    <button id="signin-button" type="submit" onclick="window.location.href='signin.html'"><b>Sign in</b></button>
+                    <button id="login-button" type="submit" onclick="window.location.href='joinnow.html'"><b>Join Now</b></button>
+                </div>
 
-                
             </div>
 
 
@@ -40,14 +45,9 @@
 
             <div class="first-image">
 
-                <div class="overlap">
-
-                    <h1 class="drift-into-joy">Welcome to Starbucks</h1>
-                    <button class="discover-the-flavor" type="submit" onclick="window.location.href='menu.html'">Discover the Flavors</button>
+                <h1 class="drift-into-joy">Welcome to Starbucks</h1>
+                <button class="discover-the-flavor" type="submit" onclick="window.location.href='menu.html'">Discover the Flavors</button>
                 
-                    
-                </div>
-
             </div>
                 
 
@@ -59,16 +59,16 @@
             
             <div class="image-card">
                 <div id="image-1"></div>
-                <h2>A Berry Bright Escape</h2>
-                <p>Let the aroma notes and velvety blends add a little glow to your everyday.  🌸</p>
-                <button id="Discover-button" type="submit" onclick="window.location.href='menu.html'"><b>Discover More</b></button>
+                <h2 style="position: relative; top: 50px;">A Berry Bright Escape</h2>
+                <p style="position: relative; top: 30px">Let the aroma notes and velvety blends add a little glow to your everyday.  🌸</p>
+                <button style="position: relative; top: 30px" class="discover-button" type="submit" onclick="window.location.href='menu.html'"><b>Discover More</b></button>
             </div>
 
             <div class="image-card">
                 <div id="image-2"></div>
-                <h2>Fresh Flavors in Full Bloom</h2>
-                <p>Enjoy light, vibrant bites inspired by the sweetness of spring — made to brighten every moment. 🌷</p>
-                <button id="Discover-button" type="submit" onclick="window.location.href='menu.html'"><b>Discover More</b></button>
+                <h2 style="position: relative; top: 50px;">Fresh Flavors in Full Bloom</h2>
+                <p style="position: relative; top: 30px">Enjoy every bites inspired by the your sweetness to brighten every moment. 🌷</p>
+                <button style="position: relative; top: 30px" class="discover-button" type="submit" onclick="window.location.href='menu.html'"><b>Discover More</b></button>
             </div>
             
         </div>
